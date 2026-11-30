@@ -203,7 +203,7 @@ for bin_dir in "$DTM2_ENV_BIN" "$SIGNALP_ENV_BIN"; do
 done
 
 DOWNLOAD_PY="$SCRIPT_DIR/download_pdb-fasta.py"
-SIGNALP_SH="$SCRIPT_DIR/singnalp_run.sh"
+SIGNALP_SH="$SCRIPT_DIR/signalp_run.sh"
 DTM2_SH="$SCRIPT_DIR/dtm2_batch.sh"
 SELECT_DOMAIN_SH="$SCRIPT_DIR/select_domain.sh"
 FOLDSEEK_SH="$SCRIPT_DIR/run_foldseek.sh"
