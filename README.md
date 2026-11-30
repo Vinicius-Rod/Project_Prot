@@ -285,7 +285,7 @@ done
 
 echo ""
 echo "Pipeline concluído com sucesso (etapas 1/6 a 6/6)."
-echo "Logs (.txt) salvos em: $LOG_DIR"```
+echo "Logs (.txt) salvos em: $LOG_DIR" ```
 
 
 
@@ -318,4 +318,4 @@ FOLDSEEK_TMP_DIR = FOLDSEEK_ARCHIVES / "tmp"
 
 # Cache de anotação e lista padrão de proteínas (UniProt IDs)
 ANNOTATION_CACHE_FILE = RESULTS_DIR / "annotation_cache.json"
-PROTEINS_LIST_FILE = PROJECT_CONFIG / "proteins_list.txt"
+PROTEINS_LIST_FILE = PROJECT_CONFIG / "proteins_list.txt" ```
