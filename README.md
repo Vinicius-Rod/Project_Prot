@@ -26,4 +26,4 @@ FOLDSEEK_TMP_DIR = FOLDSEEK_ARCHIVES / "tmp"
 
 # Cache de anotação e lista padrão de proteínas (UniProt IDs)
 ANNOTATION_CACHE_FILE = RESULTS_DIR / "annotation_cache.json"
-PROTEINS_LIST_FILE = PROJECT_CONFIG / "proteins_list.txt" ```
+PROTEINS_LIST_FILE = PROJECT_CONFIG / "proteins_list.txt"
